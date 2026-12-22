@@ -1,0 +1,8 @@
+#!/bin/bash
+
+#Mathemtical comparison using if-else statements
+
+if[ $1==10 ]
+then
+	echo "The first argument is equal to 10"
+fi
